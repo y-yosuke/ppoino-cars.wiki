@@ -1,2 +1,2 @@
 - [SimScale アカウント登録](https://github.com/y-yosuke/ppoino-cars/wiki/SimScale-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E7%99%BB%E9%8C%B2)
-- [車両データ](https://github.com/y-yosuke/ppoino-cars/wiki/%E8%BB%8A%E4%B8%A1%E3%83%87%E3%83%BC%E3%82%BF)
+- [車両データ]()
