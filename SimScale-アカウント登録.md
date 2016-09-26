@@ -1,5 +1,4 @@
-
-## SimScale で free のアカウントを作成
+SimScale で free のアカウントを作成する．
 
 SimScale : https://www.simscale.com/
 
