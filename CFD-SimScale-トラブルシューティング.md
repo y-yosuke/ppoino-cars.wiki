@@ -12,7 +12,7 @@
 ＜対策＞
 
 - 設定でハードウェアアクセラレーションを有効に
-- flags で #ignore-gpu-blacklist を有効に
+- chrome://flags で #ignore-gpu-blacklist を有効に
 
 
 ＜参考＞
