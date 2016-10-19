@@ -12,5 +12,6 @@
   - Chrome 54.0.2840.59 (64-bit)
 
 ＜参考＞
-http://stackoverflow.com/questions/15141974/does-webgl-work-on-chrome-on-a-mac
-http://8570w.blogspot.jp/2016/02/google-chrome.html
+
+- http://stackoverflow.com/questions/15141974/does-webgl-work-on-chrome-on-a-mac
+- http://8570w.blogspot.jp/2016/02/google-chrome.html
