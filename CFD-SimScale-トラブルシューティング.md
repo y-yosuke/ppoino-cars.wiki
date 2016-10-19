@@ -1,15 +1,18 @@
 ブラウザ Chrome で SimScale の3Dグラフィックスが X3DOM のエラーで表示されないことがあった．
 
+＜対策＞
 
 - 設定でハードウェアアクセラレーションを有効に
 - flags で #ignore-gpu-blacklist を有効に
 
 
-- トラブル環境
+＜トラブル環境＞
+
   - MacBook Air (13-inch, Mid 2011)
     - https://support.apple.com/kb/sp683?locale=ja_JP&viewlocale=ja_JP
   - OS X 10.9.5
   - Chrome 54.0.2840.59 (64-bit)
+
 
 ＜参考＞
 
