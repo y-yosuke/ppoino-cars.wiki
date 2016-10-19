@@ -6,3 +6,4 @@
 - [メッシュの作成](https://github.com/y-yosuke/ppoino-cars/wiki/メッシュの作成)
 - [シミュレーション計算](https://github.com/y-yosuke/ppoino-cars/wiki/シミュレーション計算)
 - [シミュレーション結果を見る](https://github.com/y-yosuke/ppoino-cars/wiki/シミュレーション結果を見る)
+- [CFD SimScale トラブルシューティング](https://github.com/y-yosuke/ppoino-cars/wiki/CFD-SimScale-トラブルシューティング)
