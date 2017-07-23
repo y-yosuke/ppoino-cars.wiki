@@ -8,6 +8,7 @@ SimScale で free のアカウントを作成する．
       - 500GB のストレージ利用が可能
   - 有料アカウント
     - Professional Plan ~€170/month~ : Private Project（非公開プロジェクト）の利用
+      - 200 core hours / 6 hours
     - Enterprise Plan ~€850/month~
 
 アカウントを作る際の Tips
